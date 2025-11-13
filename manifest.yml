@@ -1,0 +1,11 @@
+---
+applications:
+- name: pm-data-science
+  timeout: 180  # en segundos
+  memory: 10240M
+  disk_quota: 4096M  # o 3072M, 4096M según necesidad
+  instances: 1
+  buildpacks:
+    - python_buildpack
+  env:
+    FLASK_ENV: production
